@@ -41,6 +41,8 @@
     "react-server-dom-webpack@0.0.0-experimental-c8b778b7f-20220825": {
       "react": "^18.2.0"
     },
-    "engine.io": "^6.6.13"
+    "engine.io": "^6.6.13",
+    "body-parser": "^1.20.9",
+    "serialize-javascript": "^7.1.3"
   }
 }
